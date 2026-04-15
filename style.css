@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 100%;
+}
+
+body {
+    height: 100vh;
+}
+:root{
+    ---bg-clr:#fff;
+    ---grey:#d2d5da;
+    ---grey-1:#e5e7eb;
+    ---content-bg-clr:#d2d5da;
+    ---btn-clr:#1d1d1f;
+    ---input-pad: 10px;
+    ---span:#394150;
+    ---shadow: #1117290d;
+}
+
+.author-info {
+    font-size: .9rem;
+    text-align: center;
+    margin-top: 1rem;
+    color: rgb(55, 65, 81);
+}
+
+.author-info a {
+    text-decoration: none;
+    font-family: cursive;
+}
+
+/* --spans-- */
+span,label{
+    font-weight: 700;
+}
+/* -----sum-select_font----- */
+.sum-select_font, .clr{
+    color: var(---span);
+}
+
+/* --------------------Hovers-------------------- */
+
+.contact-btn:hover, .btn:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.article-cont:hover {
+    box-shadow: 0  2px 1px -1px var(---span);
+    padding: 5px;
+}
+
+/* -----------------------------Main section----------------------------- */
+.main{
+    background: url(./resources/background-image@2x.png) no-repeat #f3f4f6;
+    background-size: contain;
+}
+
+
+/* -------heading---------- */
+.heading{
+    text-align: center;
+    color: #fff;
+    max-width: 1300px;
+    width: 100%;
+    font-size: 1.2rem;
+}
+.heading span{
+    display: inline-block;
+    background: var(---btn-clr);
+    padding: 5px 7px;
+    position: relative;
+    top: -2.5px;
+    margin: 30px .63rem;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: .7rem;
+}
+
+/* ---------------------------------sub-main------------------------ */
+.sub-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(---bg-clr);
+    border-radius: 10px;
+    box-shadow: 0 4px 4px -1px var(---shadow);
+    max-width: 1300px;
+    width: 95%;
+    margin: 0 auto;
+
+}
+
+/* 
+------------------------------------------article--------------------------------------- */
+.article{
+    background: var(---content-bg-clr);
+    width: 90%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: .63rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.article-cont{
+    display: grid;
+    grid-template-columns: 0fr 1fr;
+    transition: 0.5s ease;
+}
+
+/*------------- article-cont images------------- */
+.img-1,.img-2,.img-3{
+    width: 7rem;
+    height: 7rem;
+    border-radius: 10px;
+    background: var(---grey-1);
+    text-align: center;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.article-cont img{
+    width: 40%;
+    height: 70%;
+}
+.img-3 img{
+    width: 70%;
+}
+
+/* -------------------------Article items and desription------------------------- */
+.item{
+    margin-top: 12px;
+}
+
+
+.item .desription{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+.item .color{
+    padding-top: 5px;
+}
+
+.x1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 45px;
+}
+
+/* --------------------------------article-form-------------------------------- */
+.article .form{
+    display: flex;
+    margin: 10px;
+    margin-top: 15px;
+}
+
+input, #countrty{
+    height: 40px;
+}
+
+.article .form .input-1{
+    background: var(---bg-clr);
+    border-radius: 5px;
+    border: none;
+    width: 75%;
+    padding-left: 5px;
+    padding: var(---input-pad) 7px;
+    margin-right: 7px;
+}
+
+.article .form .btn{
+    background: var(---btn-clr);
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: var(---input-pad) 5px;
+    width: 25%;
+    transition: 0.5s ease;
+}
+
+.sum-select div{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    margin-left: 10px;
+}
+
+/* -------------------------contact section------------------------- */
+.contact-info{
+    background: var(---bg-clr);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+
+.contact-info h4{
+    margin-top: 25px;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.contact div{
+    margin: 30px 0;
+}
+
+#name,#email{
+    width: 90%;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background: var(---grey);
+    padding: var(---input-pad);
+}
+
+.country-postal{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 900px;
+    position: relative;
+    top: -20px;
+    width: 100%;
+}
+#country, #postal{
+    margin-top: 10px;
+    height: 50px;
+    width: 100%;
+}
+
+/* ------------------select option------------------ */
+#country{
+    border: none;
+    border-radius: 7px;
+    padding: var(---input-pad) 5px;
+    background: var(---grey);
+    width: 95%;
+}
+
+/* ----------------------postal---------------------- */
+#postal{
+    border: none;
+    border-radius: 5px;
+    background: var(---grey);
+    padding: var(---input-pad) 7px;
+    max-width: 255px;
+    width: 80%;
+}
+
+.contact-btn{
+    position: relative;
+    top: -35px;
+    width: 90%;
+    border: none;
+    border-radius: 5px;
+    background: var(---btn-clr);
+    color: var(---bg-clr);
+    padding: var(---input-pad) 0;
+    transition: 0.5s ease;
+}

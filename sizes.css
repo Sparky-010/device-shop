@@ -1,0 +1,94 @@
+@media (max-width: 85rem){
+    /* desktop 1350px*/
+    html{
+        font-size: 100%;
+    }
+    
+    .heading{
+    margin-left: -40px;
+    }
+}
+
+
+@media (max-width: 64rem){
+    /* tablet  1024px*/
+    
+    .heading{
+    margin-left: -40px;
+    }
+
+    .contact div{
+        margin: 20px 0;
+    }
+}
+
+
+@media (max-width: 26rem){
+    /* mobile  412px*/
+    
+
+    .heading{
+        margin: 0 auto;
+        font-size: 1.5rem;
+    }
+
+    .heading span{
+        -size: 1.5rem;
+        display: inline-block;
+        text-align: center;
+        margin: 10px auto 50px  auto;
+        position: relative;
+        /* top: -30px; */
+    }
+
+    .sub-main{
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        background: transparent;
+        border-radius: 0;
+        /* padding-bottom: 10px; */
+        box-shadow: none;
+    }
+
+    .article{
+        margin-top: -30px;
+        padding: 10px;
+        padding-right: 20px;
+        border-top-right-radius: 10px;
+        border-bottom-left-radius: 0px;
+    }
+
+    .img-1,.img-2,.img-3{
+        width: 4rem;
+        height: 4rem;
+    }
+
+    .x1{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 5px;
+    }
+
+    .article .form .btn{
+        width: 30%;
+        margin-right: -7px;
+    }
+    .contact-info{
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 10px;
+        padding-left: 20px;
+        padding-bottom: 20px;
+        width: 90%;
+    }
+    input, #country, #postal{
+        height: 35px;
+    }
+    .contact div{
+        margin: 10px 0;
+    }
+
+    .contact-btn{
+        top: -20px;
+    }
+}
